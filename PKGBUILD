@@ -1,6 +1,6 @@
 pkgname=simdjson
-pkgver=4.0.7
-pkgrel=1
+pkgver=4.2.4
+pkgrel=2
 pkgdesc="A C++ library to see how fast we can parse JSON with complete validation."
 arch=('x86_64')
 url="https://github.com/simdjson/simdjson"
@@ -8,7 +8,7 @@ license=('Apache-2.0')
 depends=('gcc-libs')
 makedepends=('cmake')
 source=(https://github.com/simdjson/simdjson/archive/v${pkgver}/${pkgname}-${pkgver}.tar.gz)
-sha256sums=(d2d15490605858d3dd42e90d25e0fde31c53446b7d3cde9ef334449236927916)
+sha256sums=(6f942d018561a6c30838651a386a17e6e4abbfc396afd0f62740dea1810dedea)
 
 build() {
     cd ${pkgname}-${pkgver}
